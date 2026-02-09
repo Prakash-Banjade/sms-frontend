@@ -83,13 +83,13 @@ export function DynamicSelect<T extends FieldValues, F = any>({
                             }
                             {
                                 Array.isArray(data) ? ( // data can be array or object based on if pagination is applied from backend
-                                    data?.map((option) => (
+                                    data?.map((option: any) => (
                                         <SelectItem key={option.id ?? option.value} value={option.id ?? option.value}>
                                             {option[labelKey]}
                                         </SelectItem>
                                     ))
                                 ) : (
-                                    data?.data?.map((option) => (
+                                    data?.data?.map((option: any) => (
                                         <SelectItem key={option.id ?? option.value} value={option.id ?? option.value}>
                                             {option[labelKey]}
                                         </SelectItem>

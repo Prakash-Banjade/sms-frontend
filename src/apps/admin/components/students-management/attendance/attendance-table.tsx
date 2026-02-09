@@ -78,7 +78,7 @@ export default function AttendanceTable({ attendances, setAttendances }: Props) 
                                                 variant={
                                                     student.attendance?.status === status
                                                         ? variant
-                                                        : "outline-solid"
+                                                        : "outline"
                                                 }
                                                 size="sm"
                                                 onClick={() => handleStatusChange(student.account?.id, status)}
